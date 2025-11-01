@@ -1,0 +1,202 @@
+/* ------------------- DEFAULT ------------------- */
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: white;
+  box-sizing: border-box;
+  margin: 0 0;
+}
+
+/* ------------------------------------------------ */
+
+/* ------------------- HEADINGS ------------------- */
+header {
+  background-image: url(../banner.jpg);
+  background-size: cover;
+  height: 150px;
+  padding: 10px 0;
+}
+
+.hdg {
+    text-align: center;
+    margin: 5px 0px;
+}
+
+h1 {
+    font-size: 75px;
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+    height: fit-content;
+    width: fit-content;
+    margin: auto auto;
+    position: relative;
+    top: 25px;
+}
+
+h2 {
+  font-size: 25px;
+  padding: 20px;
+  text-align: center;
+}
+
+h3 {
+  font-size: 20;
+  text-decoration: underline;
+  letter-spacing: 2px;
+}
+/* ------------------------------------------------ */
+
+/* ------------------- HEADINGS ------------------- */
+
+/* ------------------ BACKGROUND ------------------ */
+.bkgnd {
+    background-color: hsl(0, 0%, 63%);
+    padding: 1px;
+    height: max-content;
+}
+
+/* ------------------------------------------------ */
+
+/* ------------------ CONTAINERS ------------------ */
+
+/* SHARED ------------------ */
+.container {
+  margin: 0px auto;
+  box-sizing: border-box;
+  width: fit-content;
+  height: auto;
+}
+
+/* ------------------------- */
+
+/* TOP --------------------- */
+.boxes {
+  display: inline-block;
+  height: 525px;
+  width: 500px;
+  background-color: hsla(0, 0%, 80%, 0.25);
+  border: 2px dashed coral;
+  margin: 0px 0px 20px 20px;
+}
+
+p.html-text {
+    margin-left: 15px;
+    color: rgb(21, 71, 145);
+    position: absolute;
+}
+
+p.css-text {
+    margin-left: 15px;
+    color: rgb(240, 229, 17);
+    position: absolute;
+}
+
+
+.tab {
+    margin-left: 2em;
+}
+
+.comment {
+    color: rgb(51, 152, 51);
+}
+
+.css-dec {
+  color: rgb(125, 223, 255);
+}
+/* BOTTOM ------------------ */
+
+.tables {
+  display: inline-block;
+  background-color: hsla(0, 0%, 80%, 0.25);
+  border: 2px dashed coral;
+  margin: 0px 0px 20px 20px;
+  width: 805px;
+}
+
+.table-body {
+  margin: 10px 20px;
+}
+
+table {
+  height: 40%;
+  width: 760PX;
+  margin: 20px 20px;
+  overflow-y: scroll;
+  position: static;
+}
+
+thead th {
+  background: rgba(255, 127, 80,0.5);
+  color: #FFF;
+  font-weight: normal;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.th-main {
+    background: rgba(255, 127, 80, 0.8);
+}
+
+tr td {
+  background: hsla(0, 0%, 80%, 0.5);
+  color: black;
+  border-bottom: 1px solid #FFF;
+  margin-bottom: 5px;
+}
+
+.table-element {
+  background-color: hsla(53, 100%, 50%, 0.2);
+}
+
+/* ------------------------- */
+
+/* FISH -------------------- */
+
+.fish {
+  height: 354px;
+  width: 512px;
+  position: absolute;
+  top: 500px;
+  left: 0px;
+  background-image: url('../fish-18642_512.gif');
+  background-size: contain;
+  z-index: 1;
+}
+
+.sticky-fish {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  height: 800px;
+  width: 356px;
+}
+
+.fish2 {
+  height: 177px;
+  width: 256px;
+  position: sticky;
+  top: 250px;
+  right: 0px;
+  background-image: url('../fish-18858_256.gif');
+  background-size: contain;
+  z-index: auto;
+}
+
+/* ------------------------- */
+
+/* ------------------------------------------------ */
+
+/* -------------------- FOOTER -------------------- */
+
+.margins {
+    text-align: center;
+    background-color: hsla(240, 8%, 26%, 0.8);
+    padding: 10px 0;
+}
+
+footer {
+    width: 100%;
+    bottom: 0px;
+}
+
+/* ------------------------------------------------ */
