@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>SCBCheatsheet</title>
+        <link href="./resources/CSS/style.css" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <h1>HTML & CSS Cheatsheet</h1>
+        </header>
+        <div class="bkgnd">
+            <!-- HTM / CSS STRUCTURES -->
+            <div class="container top">
+                <h2 class="hdg">Basic HTML & CSS Anatomy</h2>
+                <div class="boxes">  
+                    <!-- HTML STRUCTURE -->
+                    <h3 class="hdg">HTML</h3>
+                    <!-- Doc & HTML Root -->
+                    <p class="html-text">
+                        <strong><em>Document type declaration</em></strong><br>
+                        &lt;!DOCTYPE html&gt;<br>
+                        <strong><em>html element (Main Root)</em></strong><br>
+                        &lt;html&gt;<br>
+                        <span class="tab"></span><em>↑ Opening tag</em><br>
+                        <em>...</em><br>
+                        <span class="tab"></span><em>↓ Closing tag</em><br>
+                        &lt;/html&gt;<br>
+                        
+                        <!-- Comments -->
+                        <br>
+                        <em>↓ Comments</em><br>
+                        <span class="comment">&lt!-- Comments do not show on page --&gt</span><br><br>
+                        
+                        <!-- Metadata -->
+                        &lt;html&gt;<br>
+                        </span><span class="tab"></span><em>metadata elements e.g:</em><br>
+                        <span class="tab"></span>&lt;head&gt;<br>
+                        <span class="tab"></span><span class="tab"></span>&lt;title&gt;<em>...</em>&lt;/title&gt;<br>
+                        <span class="tab"></span><span class="tab"></span>&lt;link&gt;<em> (autoclosing element)</em><br>
+                        <span class="tab"></span>&lt;/head&gt;<br>
+                        <!-- Section Root -->
+                        <span class="tab"></span>&lt;body&gt;<em> One and only section root:</em><br>
+                        <span class="tab"></span><span class="tab"></span>&lt;div&gt;<em>...</em>&lt;/div&gt;<br>
+                        <span class="tab"></span><span class="tab"></span>&lt;p&gt;<em>...</em>&lt;/p&gt;<br>
+                        <span class="tab"></span><span class="tab"></span><em>... see table below for additional elements</em><br>
+                        <span class="tab"></span>&lt;/body&gt;<br>
+                        &lt;/html&gt;<br>
+                    </p>
+                </div>
+                <!-- CSS STRUCTURE -->
+                <div class="boxes">  
+                    <h3 class="hdg">CSS</h3>
+                    <p class="css-text">
+                        <strong><em>Document declaration not required</em></strong><br><br>
+                        <strong><em>Selector types:</em></strong><br><br>
+                        <em>Universal Selector</em><br>
+                        * {<br>
+                        <span class="tab"></span><em class="css-dec">CSS declarations</em><br>
+                        }<br><br>
+                        <em>Element Selectors</em><br>
+                        p {<br>
+                        <span class="tab"></span><em class="css-dec">CSS declarations</em><br>
+                        }<br><br>
+                        <em>Class Selectors</em><br>
+                        .someclass {<br>
+                        <span class="tab"></span><em class="css-dec">CSS declarations</em><br>
+                        }<br><br>
+                        <em>ID Selectors</em><br>
+                        #someid {<br><br>
+                        <span class="tab"></span><em class="css-dec">CSS declarations</em><br>
+                        }<br><br>
+                    </p>
+                </div>
+            </div>
+            <div class="container bottom">
+                <h2 class="hdg">Additional HTML Elements &amp; Attributes and CSS Declarations</h1>
+
+                <!-- HTML TABLE -->
+                <div class="tables">
+                    <table class="table-body">
+                        <h3 class="hdg">HTML</h3>
+                        <thead>
+                            <th colspan="2" class="th-main">Section Root</th>
+                        </thead>
+                        <thead>
+                            <th>Element</th>
+                            <th>Description</th>
+                        </thead>
+                        <tr>
+                            <td class="table-element">&lt;body&gt;...&lt;/body&gt;</td>
+                            <td>This is the root element in which all html data is contained</td>
+                        </tr>
+                        <thead>
+                            <th colspan="2" class="th-main">Content Sectioning</th>
+                        </thead>
+                        <tr>
+                            <td class="table-element">&lt;header&gt;...&lt;/header&gt;</td>
+                            <td>Top of page header</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">&lt;h*&gt;...&lt;/h*&gt;</td>
+                            <td>The 6 levels of headings h1 - h6</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">&lt;nav&gt;...&lt;/nav&gt;</td>
+                            <td>Section that provides navigation links</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">&lt;footer&gt;...&lt;/footer&gt;</td>
+                            <td>Bottom of page footer</td>
+                        </tr>
+                        <thead>
+                            <th colspan="2" class="th-main">Text Content</th>
+                        </thead>
+                        <tr>
+                            <td class="table-element">&lt;div&gt;...&lt;/div&gt;</td>
+                            <td>Generic container for the flow of content on the page</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">&lt;p&gt;...&lt;/p&gt;</td>
+                            <td>Paragraph of text</td>
+                        </tr>
+                        <thead>
+                            <th colspan="2" class="th-main">Inline Content</th>
+                        </thead>
+                        <tr>
+                            <td class="table-element">&lt;span&gt;...&lt;/span&gt;</td>
+                            <td>Generic inline container for text</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">&lt;a&gt;...&lt;/a&gt;</td>
+                            <td>Creates a hyperlink of the surrounded text</td>
+                        </tr>
+                        <thead>
+                            <th colspan="2" class="th-main">Tables</th>
+                        </thead>
+                        <tr>
+                            <td class="table-element">&lt;table&gt;...&lt;/table&gt;</td>
+                            <td>Root of tabular data</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">&lt;thead&gt;...&lt;/thead&gt;</td>
+                            <td>Comprises the table header</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">&lt;th&gt;...&lt;/th&gt;</td>
+                            <td>Defines the header</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">&lt;tr&gt;...&lt;/tr&gt;</td>
+                            <td>Defines the rows</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">&lt;td&gt;...&lt;/td&gt;</td>
+                            <td>Defines row data</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- CSS Table -->
+                <div class="tables">
+                    <table class="table-body">
+                        <h3 class="hdg">CSS</h3>
+                        <thead>
+                            <th colspan="3" class="th-main">CSS Styling</th>
+                        </thead>
+                        <thead>
+                            <th>property</th>
+                            <th>Example Value</th>
+                            <th>Description</th>
+                        </thead>
+                        <tr>
+                            <td class="table-element">background-image:</td>
+                            <td>url('[location of image]')</td>
+                            <td>This sets a background image on an element</td>
+                        </tr>
+                        <!-- <thead>
+                            <th colspan="2" class="th-main">Content Sectioning</th>
+                        </thead> -->
+                        <tr>
+                            <td class="table-element">border</td>
+                            <td>[width] [style] [color]</td>
+                            <td>This sets the border of the element</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">color</td>
+                            <td>[color]</td>
+                            <td>This sets the foreground color</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">display</td>
+                            <td>[inline-block]</td>
+                            <td>This changes the layout of an element</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">font-family</td>
+                            <td>Arial</td>
+                            <td>This changes the font of text</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">text-align</td>
+                            <td>center</td>
+                            <td>This changes the alignment of text</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">height</td>
+                            <td>100px</td>
+                            <td>The height of the element</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">width</td>
+                            <td>75px</td>
+                            <td>The width of the element</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">padding</td>
+                            <td>20px</td>
+                            <td>The padding of an element</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">margin</td>
+                            <td>25px</td>
+                            <td>The margin of an element</td>
+                        </tr>
+                        <thead>
+                            <th colspan="3" class="th-main">Pseudo classes</th>
+                        </thead>
+                        <tr>
+                            <td class="table-element">:link</td>
+                            <td>.someclass:link</td>
+                            <td>The signifiers that display a link</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">:visited</td>
+                            <td>.someclass:visited</td>
+                            <td>The signifiers showing a visited link</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">:hover</td>
+                            <td>.someclass:hover</td>
+                            <td>The signifiers illustrating mouse hover</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">:active</td>
+                            <td>.someclass:active</td>
+                            <td>The signifiers showing when a interaction is made</td>
+                        </tr>
+                        <thead>
+                            <th colspan="3" class="th-main">Pseudo Elements</th>
+                        </thead>
+                        <tr>
+                            <td class="table-element">::before</td>
+                            <td>li + li::before</td>
+                            <td>Used to add content before an element</td>
+                        </tr>
+                        <tr>
+                            <td class="table-element">::after</td>
+                            <td>li + li::after</td>
+                            <td>Used to add content after an element</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <div class="fish"></div>
+            <div class="sticky-fish">
+                <div class="fish2"></div>
+            </div>
+            </div>
+        </div>
+        <footer>
+            <div class="margins">
+                SCBC
+            </div>
+        </footer>
+    </body>
+</html>
